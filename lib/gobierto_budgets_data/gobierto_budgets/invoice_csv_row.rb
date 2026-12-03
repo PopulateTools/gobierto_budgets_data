@@ -6,7 +6,7 @@ module GobiertoBudgetsData
   module GobiertoBudgets
     class InvoiceCsvRow
       DNI_REGEX = /\A\d{8}[A-Z]/i
-      NIE_REGEX = /\A[A-Z]\d{7}[A-Z]/i
+      NIE_REGEX = /\A[XYZ]\d{7}[A-Z]/i
       FORMAT_ES = "%d/%m/%Y"
       FORMAT_INT = "%Y-%m-%d"
 
